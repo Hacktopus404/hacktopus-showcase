@@ -1,9 +1,7 @@
 <p align="center">
-  <img src="https://media.giphy.com/media/coxQHKASG60HrHtvkt/giphy.gif" width="180"/>
+  <img src="https://user-images.githubusercontent.com/95478989/198955082-6e78ebb5-e1e4-49f9-8d32-6e5af3984dcd.gif" width="400"/>
 </p>
-
-<h1 align="center">🐙 Hacktopus404</h1>
-<h3 align="center"><em>Work Hard • Dream Big • Build Smart</em></h3>
+<h1 align="center">🚀 Hacktopus404 Team & Tech Stack</h1>
 
 <p align="center">
   <img src="https://img.shields.io/github/forks/Hacktopus404/hacktopus-showcase?style=for-the-badge" />
@@ -59,7 +57,7 @@ We are a team of techy geeks from IIEST SHIBPUR trying to make changes through o
 </p>
 ---
 
-## 🧩 How to Contribute
+<h1 align="center">🧩 How to Contribute </h1>
 
 Hacktopus404 members can propose new project ideas via:
 1. Open a pull request adding a folder under `showcase/`
@@ -70,7 +68,7 @@ All submissions will be reviewed by maintainers before merging.
 
 ---
 
-## 🌐 Connect With Us
+<h1 align="center"> 🌐 Connect With Us</h1>
 
 <p align="center">
   <a href="mailto:hacktopus404.team@gmail.com"><img src="https://img.shields.io/badge/Email-hacktopus404.team@gmail.com-red?style=for-the-badge&logo=gmail"></a>

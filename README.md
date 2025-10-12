@@ -2,7 +2,7 @@
   <img src="https://media.giphy.com/media/coxQHKASG60HrHtvkt/giphy.gif" width="180"/>
 </p>
 
-<h1 align="center">🐙 Hacktopus404 Showcase</h1>
+<h1 align="center">🐙 Hacktopus404</h1>
 <h3 align="center"><em>Work Hard • Dream Big • Build Smart</em></h3>
 
 <p align="center">
@@ -13,12 +13,30 @@
 
 ---
 
-## 🚀 About This Repository
+<h2 align="center"> 🚀 About</h2>
 
 Welcome to **Hacktopus404 Showcase** — a public gallery of our **finalized projects** built by passionate developers from the Hacktopus404 team.  
 Each project reflects our collaboration, creativity, and commitment to engineering excellence.
 We are a team of techy geeks from IIEST SHIBPUR trying to make changes through our code
 
+---
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Node.js-Express.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Next.js-Fullstack-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-Data%20Management-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-AI%2FML-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TensorFlow-Deep%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Flask-Fast%20Backend-000000?style=for-the-badge&logo=flask&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-Deployment-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-Cloud-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Postman-API%20Testing-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Figma-UI%2FUX%20Design-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-GitHub%20Workflow-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jira-Agile%20Management-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
+</p>
 ---
 
 ## 🧠 Featured Projects
@@ -32,16 +50,20 @@ We are a team of techy geeks from IIEST SHIBPUR trying to make changes through o
 > 💡 More projects coming soon! See [`PROJECTS.md`](PROJECTS.md) for the complete list.
 
 ---
+<p align="center">
+  <img src="https://img.shields.io/github/last-commit/Hacktopus404/.github?style=for-the-badge&color=blue"/>
+  <img src="https://img.shields.io/github/contributors/Hacktopus404/.github?style=for-the-badge&color=brightgreen"/>
+  <img src="https://img.shields.io/github/issues/Hacktopus404/.github?style=for-the-badge&color=yellow"/>
+  <img src="https://img.shields.io/github/forks/Hacktopus404/.github?style=for-the-badge&color=orange"/>
+  <img src="https://img.shields.io/github/stars/Hacktopus404/.github?style=for-the-badge&color=ff69b4"/>
+</p>
+---
 
 ## 🧩 How to Contribute
 
-Hacktopus404 members can propose new finalized projects via:
+Hacktopus404 members can propose new project ideas via:
 1. Open a pull request adding a folder under `showcase/`
-2. Include a `README.md` with:
-   - Project overview  
-   - Tech stack  
-   - Key contributors  
-   - Link to original repo  
+2. Dm the respective Domain Admins 
 3. Add a short entry in `PROJECTS.md`
 
 All submissions will be reviewed by maintainers before merging.

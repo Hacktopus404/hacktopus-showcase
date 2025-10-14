@@ -82,3 +82,4 @@ All submissions will be reviewed by maintainers before merging.
 </p>
 
 <p align="center"><em>Crafting the Future, One Commit at a Time 🛠️</em></p>
+Maintainer @Asmit159 @amritmondal9641-arch @Jit338
